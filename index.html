@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eZon - Interactive Flat Panel Displays</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="image/ezon_logo2.png" alt="eZon Logo" />
+      </a>
+
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#solutions" class="nav-link">Solutions</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Get Quote</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SLIDER -->
+  <section class="hero" id="home">
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <img src="image/banner1.png" alt="Banner 1" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-slide">
+        <img src="image/banner2.png" alt="Banner 2" />
+        <div class="hero-overlay"></div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <h1>Beyond Display.<br />Towards Intelligent Collaboration</h1>
+      <p>All-in-one interactive display for meetings, classrooms, and hybrid collaboration with cutting-edge technology.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i> Book Demo
+        </a>
+        <a href="#" class="btn btn-outline">
+          <i class="fas fa-download"></i> Download Brochure
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-controls">
+      <button class="hero-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+      <button class="hero-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <div class="hero-dots">
+      <span class="hero-dot active" data-slide="0"></span>
+      <span class="hero-dot" data-slide="1"></span>
+    </div>
+  </section>
+
+  <!-- PRODUCT HERO -->
+  <section class="product-hero">
+    <div class="container">
+      <div class="product-info">
+        <div class="product-meta">
+          <img src="image/ezon_logo.png" alt="eZon" />
+          <span>Interactive Flat Panel Displays</span>
+        </div>
+
+        <h1>eZon Interactive Flat Panel Displays</h1>
+        <p class="product-tagline">Beyond Display. Towards Intelligent Collaboration</p>
+        <p class="product-desc">
+          All-in-one interactive display for meetings, classrooms, and hybrid collaboration with cutting-edge technology.
+        </p>
+
+        <div class="product-cta">
+          <div class="product-buttons">
+            <a href="#contact" class="btn btn-primary">Get Price / Book Demo</a>
+            <a href="#" class="btn btn-outline">Download Product Brochure</a>
+          </div>
+
+          <ul class="product-specs">
+            <li>4K Zero-Bonding Anti-Glare Display</li>
+            <li>AI Camera + 8 Mic Array</li>
+            <li>Android + Windows Dual OS</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="product-image">
+        <img src="https://placehold.co/560x360" alt="eZon Display" />
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY EZON - FEATURES -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Why eZon?</span>
+        <h2 class="section-title">Smarter Collaboration Starts Here</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-display"></i>
+          </div>
+          <span class="feature-label">Signal</span>
+          <h3>Zero-Bonding 4K Display</h3>
+          <p>No air gap, true colours, low glare for exceptional visual clarity.</p>
+          <div class="feature-impact">Less eye strain • Sharper visuals</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <span class="feature-label">Signal</span>
+          <h3>AI Camera + 8 Mic Array</h3>
+          <p>Speaker tracking and intelligent noise reduction technology.</p>
+          <div class="feature-impact">Perfect hybrid meetings</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-wifi"></i>
+          </div>
+          <span class="feature-label">Signal</span>
+          <h3>Wireless Casting</h3>
+          <p>Up to 4 devices sharing simultaneously without cables.</p>
+          <div class="feature-impact">Faster collaboration</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <span class="feature-label">Signal</span>
+          <h3>Dual OS Support</h3>
+          <p>Android and Windows flexibility for any workflow.</p>
+          <div class="feature-impact">Easy IT integration</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USE CASES -->
+  <section class="usecases">
+    <div class="container">
+      <div class="usecases-grid">
+        <div class="usecase-item">
+          <img src="image/icon/12.png" alt="Meeting Rooms" />
+          <span>Meeting Rooms</span>
+        </div>
+        <div class="usecase-item">
+          <img src="image/icon/13.png" alt="Education" />
+          <span>Education</span>
+        </div>
+        <div class="usecase-item">
+          <img src="image/icon/14.png" alt="Retail" />
+          <span>Retail</span>
+        </div>
+        <div class="usecase-item">
+          <img src="image/icon/17.png" alt="Conferences" />
+          <span>Conferences</span>
+        </div>
+        <div class="usecase-item">
+          <img src="image/icon/16.png" alt="Seamless Tasks" />
+          <span>Seamless Tasks</span>
+        </div>
+        <div class="usecase-item">
+          <img src="image/icon/15.png" alt="Healthcare" />
+          <span>Healthcare</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Lorem ipsum dolor sit Neque</h2>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card large">
+          <h4>Ultra Series</h4>
+          <img src="https://placehold.co/500x670" alt="Ultra Series" />
+        </div>
+
+        <div class="product-card">
+          <h4>Performance Series</h4>
+          <img src="https://placehold.co/500x250" alt="Performance Series" />
+        </div>
+
+        <div class="product-card">
+          <h4>Value Series</h4>
+          <img src="https://placehold.co/500x250" alt="Value Series" />
+        </div>
+
+        <div class="product-card">
+          <h4>Conference Devices</h4>
+          <img src="https://placehold.co/500x250" alt="Conference Devices" />
+        </div>
+
+        <div class="product-card">
+          <h4>Accessories</h4>
+          <img src="https://placehold.co/500x250" alt="Accessories" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE DISPLAY -->
+  <section class="interactive-section">
+    <div class="container">
+      <div class="interactive-content">
+        <h2>Write, Connect, Collaborate.<br />Present, All in One Touch.</h2>
+        <ul>
+          <li>Natural pen-on-paper feel</li>
+          <li>Erase with hand (no tools)</li>
+          <li>Multi-user writing & annotation</li>
+          <li>Insert tables, documents</li>
+          <li>Share images, videos, graphics instantly</li>
+        </ul>
+        <div class="size-options">
+          <span class="size-pill">55"</span>
+          <span class="size-pill">65"</span>
+          <span class="size-pill">75"</span>
+          <span class="size-pill">86"</span>
+          <span class="size-pill">98"</span>
+          <span class="size-pill">110"</span>
+        </div>
+      </div>
+
+      <div class="interactive-features">
+        <h3>Designed for Performance</h3>
+        <div class="features-mini-grid">
+          <div class="feature-mini">
+            <img src="image/icon/1.png" alt="4K" />
+            <span>4K UHD Display<br />Anti-glare Glass</span>
+          </div>
+          <div class="feature-mini">
+            <img src="image/icon/2.png" alt="Touch" />
+            <span>Advanced Touch<br />Accuracy</span>
+          </div>
+          <div class="feature-mini">
+            <img src="image/icon/3.png" alt="Fast" />
+            <span>Ultra-fast Touch<br />Response</span>
+          </div>
+          <div class="feature-mini">
+            <img src="image/icon/4.png" alt="Multi User" />
+            <span>Multi-user<br />Collaboration</span>
+          </div>
+          <div class="feature-mini">
+            <img src="image/icon/5.png" alt="Bluetooth" />
+            <span>Bluetooth &<br />Wireless Sharing</span>
+          </div>
+          <div class="feature-mini">
+            <img src="image/icon/6.png" alt="Casting" />
+            <span>Multi-screen<br />Mirroring</span>
+          </div>
+          <div class="feature-mini">
+            <img src="image/icon/7.png" alt="WiFi" />
+            <span>Dual WiFi<br />Connectivity</span>
+          </div>
+          <div class="feature-mini">
+            <img src="image/icon/8.png" alt="Touch Screen" />
+            <span>Touch Screen<br />Interface</span>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 40px;">Cast & Collaborate, Wirelessly</h3>
+        <ul style="margin-top: 20px;">
+          <li>Split screen into multiple devices</li>
+          <li>Cast from Windows, iOS, Android</li>
+          <li>Quick local interface sharing</li>
+          <li>Built-in sharing menu for fast access</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY SECTIONS -->
+  <section class="journey-section">
+    <div class="container">
+      <div class="journey-grid">
+        <div class="journey-image">
+          <img src="https://placehold.co/750x536" alt="Collaboration Experience" />
+        </div>
+        <div class="journey-content">
+          <div class="journey-badge">Collaboration Experience</div>
+          <h2 class="journey-title">Write, Connect, Collaborate.</h2>
+          <ul>
+            <li>Natural pen-on-paper writing experience</li>
+            <li>Hand-erase functionality without using tools</li>
+            <li>Multi-user writing and real-time annotation</li>
+            <li>Seamless Bluetooth connectivity with devices</li>
+            <li>Instant insertion of tables, videos, and graphics</li>
+          </ul>
+          <a href="#" class="journey-btn">Explore Collaboration <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey-section">
+    <div class="container">
+      <div class="journey-grid reverse">
+        <div class="journey-image">
+          <img src="https://placehold.co/750x536" alt="Wireless Casting" />
+        </div>
+        <div class="journey-content">
+          <div class="journey-badge">Wireless Casting</div>
+          <h2 class="journey-title">Cast & Collaborate, Wirelessly</h2>
+          <ul>
+            <li>Split screen support for up to four simultaneous displays</li>
+            <li>Wireless casting from mobile, tablet, and laptop</li>
+            <li>QR-based instant file and content transfer</li>
+            <li>Smart annotation across any connected interface</li>
+            <li>Fully editable welcome screen</li>
+          </ul>
+          <a href="#" class="journey-btn">Discover Wireless Sharing <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey-section">
+    <div class="container">
+      <div class="journey-grid">
+        <div class="journey-image">
+          <img src="https://placehold.co/750x536" alt="Visual Superiority" />
+        </div>
+        <div class="journey-content">
+          <div class="journey-badge">Visual Superiority</div>
+          <h2 class="journey-title">Stunning Visuals, Exceptional Clarity.</h2>
+          <ul>
+            <li>4mm tempered anti-glare glass for enhanced durability</li>
+            <li>Compatible with Android, Windows, and iOS platforms</li>
+            <li>Global floating menu for quick and easy access</li>
+            <li>Zero-bonding screen technology with no dust and no reflection</li>
+          </ul>
+          <a href="#" class="journey-btn">View Display Excellence <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABS - INDUSTRY SOLUTIONS -->
+  <section class="section tabs-section" id="solutions">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Amet consectetur adipisicing elit.</h2>
+      </div>
+
+      <div class="tabs-wrapper">
+        <button class="tab-btn active" data-tab="tab1">Corporate Offices</button>
+        <button class="tab-btn" data-tab="tab2">Education & Training</button>
+        <button class="tab-btn" data-tab="tab3">Healthcare</button>
+        <button class="tab-btn" data-tab="tab4">Retail & Hospitality</button>
+        <button class="tab-btn" data-tab="tab5">Manufacturing</button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="tab-panel active" id="tab1">
+          <img src="image/tab1.png" alt="Corporate Offices" />
+        </div>
+        <div class="tab-panel" id="tab2">
+          <img src="https://placehold.co/1200x500" alt="Education" />
+        </div>
+        <div class="tab-panel" id="tab3">
+          <img src="https://placehold.co/1200x500" alt="Healthcare" />
+        </div>
+        <div class="tab-panel" id="tab4">
+          <img src="https://placehold.co/1200x500" alt="Retail" />
+        </div>
+        <div class="tab-panel" id="tab5">
+          <img src="https://placehold.co/1200x500" alt="Manufacturing" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS STORIES CAROUSEL -->
+  <section class="section stories-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Debitis dolorem odio vero</h2>
+      </div>
+
+      <div class="stories-slider">
+        <div class="stories-track" id="storiesTrack">
+          <div class="story-card">
+            <img src="https://placehold.co/416x260" alt="Story 1" />
+            <div class="story-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+          </div>
+          <div class="story-card">
+            <img src="https://placehold.co/416x260" alt="Story 2" />
+            <div class="story-text">Sed do eiusmod tempor incididunt ut labore et dolore magna.</div>
+          </div>
+          <div class="story-card">
+            <img src="https://placehold.co/416x260" alt="Story 3" />
+            <div class="story-text">Ut enim ad minim veniam, quis nostrud exercitation.</div>
+          </div>
+          <div class="story-card">
+            <img src="https://placehold.co/416x260" alt="Story 4" />
+            <div class="story-text">Duis aute irure dolor in reprehenderit in voluptate velit.</div>
+          </div>
+          <div class="story-card">
+            <img src="https://placehold.co/416x260" alt="Story 5" />
+            <div class="story-text">Excepteur sint occaecat cupidatat non proident.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="storiesPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn" id="storiesNext"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROI STATS -->
+  <section class="section roi-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">The eZon ROI Advantage</h2>
+      </div>
+
+      <div class="roi-grid">
+        <div class="roi-card">
+          <h5>Meeting Efficiency</h5>
+          <div class="roi-value positive">+30%</div>
+        </div>
+        <div class="roi-card">
+          <h5>Maintenance Cost</h5>
+          <div class="roi-value negative">−40%</div>
+        </div>
+        <div class="roi-card">
+          <h5>Engagement</h5>
+          <div class="roi-value positive">+25%</div>
+        </div>
+        <div class="roi-card">
+          <h5>IT Admin Load</h5>
+          <div class="roi-value negative">−35%</div>
+        </div>
+        <div class="roi-card">
+          <h5>Energy Savings</h5>
+          <div class="roi-value negative">−20%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+
+      <form class="contact-form" id="mainContactForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Mobile</label>
+            <div class="phone-input">
+              <select id="countryCode">
+                <option value="+91">+91</option>
+                <option value="+971">+971</option>
+                <option value="+1">+1</option>
+              </select>
+              <input type="tel" id="phone" placeholder="Mobile number" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="product">Choose a product</label>
+            <select id="product" required>
+              <option value="">Select product</option>
+              <option value="Ultra Series">Ultra Series</option>
+              <option value="Performance Series">Performance Series</option>
+              <option value="Value Series">Value Series</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Lorem ipsum dolor sit amet, consectetur adipiscing elit."></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+          </div>
+        </div>
+
+        <div id="formMessage"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <a href="#" class="footer-logo">
+        <img src="image/ezon_logo.png" alt="eZon" />
+      </a>
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CONTACT BUTTON + POPUP -->
+  <div class="floating-contact">
+    <button class="floating-btn" id="openPopup">Contact Us</button>
+  </div>
+
+  <div class="popup-overlay" id="popupOverlay"></div>
+
+  <div class="contact-popup" id="contactPopup">
+    <div class="popup-header">
+      <h5>Contact Us</h5>
+      <button class="popup-close" id="closePopup">&times;</button>
+    </div>
+
+    <form class="popup-form" id="popupContactForm">
+      <div class="form-group">
+        <input type="text" placeholder="Your Name" required />
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Your Email" required />
+      </div>
+      <div class="form-group">
+        <textarea rows="4" placeholder="Message"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit</button>
+      <div id="popupFormMessage" style="margin-top: 16px; text-align: center;"></div>
+    </form>
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
